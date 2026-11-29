@@ -14,13 +14,13 @@
 
 ```text
 ┌─ BATALHA NAVAL ──────────────────────────────────┐
-│                                                 │
+│                                                  │
 │  MAPA ............ 10 × 10                       │
 │  TRIPULAÇÃO ...... 2 jogadores                   │
-│  FROTA ........... 5 navios por jogador           │
-│  MISSÃO .......... afundar a frota adversária     │
-│                                                 │
-└─────────────────────────────────────────────────┘
+│  FROTA ........... 5 navios por jogador          │
+│  MISSÃO .......... afundar a frota adversária    │
+│                                                  │
+└──────────────────────────────────────────────────┘
 ```
 
 Projeto da disciplina de **Estrutura de Dados**, pensado para o segundo semestre de Desenvolvimento de Software. A interface usa barras cromadas, molduras azul-marinho, botões verde-lima e acertos em rosa. O mapa adversário aparece primeiro no celular e os mapas ficam ocultos durante a passagem do dispositivo.
