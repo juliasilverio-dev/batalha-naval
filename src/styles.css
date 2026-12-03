@@ -443,6 +443,11 @@ main {
   gap: 22px;
   margin-top: 12px;
 }
+.stats-panels {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
 .log-panel,
 .stats-panel {
   background: #e7ebf3;

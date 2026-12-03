@@ -156,7 +156,9 @@ batalha-naval/
 │   │   ├── Board.tsx             Tabuleiro reutilizado nas três visões
 │   │   ├── Board.test.tsx        Testes de renderização e permissões
 │   │   ├── Icon.tsx              Ícones da interface
-│   │   └── Modal.tsx             Diálogos e passagem de turno
+│   │   ├── Modal.tsx             Diálogos e passagem de turno
+│   │   ├── PlayerStats.tsx       Desempenho por jogador e resumo final dos dois
+│   │   └── PlayerStats.test.tsx  Regressões do desempenho e dos encerramentos
 │   ├── game/
 │   │   ├── types.ts              Tipos das células e da partida
 │   │   ├── game.ts               Matrizes, sorteio e regras

@@ -3,6 +3,7 @@ import Board from "./components/Board";
 import AdminBoards from "./components/AdminBoards";
 import Icon from "./components/Icon";
 import Modal from "./components/Modal";
+import PlayerStats from "./components/PlayerStats";
 import {
   coordinate,
   countSunkShips,
@@ -38,10 +39,6 @@ export default function App() {
   const playing = game.status === "playing";
   const finished = game.status === "won" || game.status === "ended";
   const hidden = handoff && playing && view === "player";
-  const shots = game.history.filter(
-    (shot) => shot.player === game.currentPlayer,
-  );
-  const hits = shots.filter((shot) => shot.result !== "water").length;
   const lastShot = game.history.at(-1);
   const remaining = remainingShipCells(player.board);
 
@@ -334,30 +331,7 @@ export default function App() {
                           </ol>
                         )}
                       </div>
-                      <div className="stats-panel">
-                        <h2>Desempenho de {player.name}</h2>
-                        <div className="stats">
-                          <div>
-                            <strong>{shots.length}</strong>
-                            <span>Disparos</span>
-                          </div>
-                          <div>
-                            <strong>
-                              {shots.length
-                                ? Math.round((hits / shots.length) * 100)
-                                : 0}
-                              %
-                            </strong>
-                            <span>Acertos (%)</span>
-                          </div>
-                          <div>
-                            <strong>
-                              {countSunkShips(enemy.board)}/{FLEET.length}
-                            </strong>
-                            <span>Afundados</span>
-                          </div>
-                        </div>
-                      </div>
+                      <PlayerStats game={game} />
                     </section>
                   </>
                 )}
